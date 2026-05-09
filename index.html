@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming Hub</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #050505;
+      color: white;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at top left, rgba(255,255,255,0.05), transparent 25%),
+        radial-gradient(circle at bottom right, rgba(0,255,255,0.08), transparent 25%);
+    }
+
+    .container {
+      width: 100%;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(20, 20, 20, 0.95);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(0,0,0,0.6);
+      backdrop-filter: blur(8px);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 40px rgba(0,255,255,0.12);
+    }
+
+    .title {
+      padding: 14px 18px;
+      font-size: 18px;
+      font-weight: bold;
+      background: linear-gradient(90deg, #111, #1c1c1c);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      letter-spacing: 1px;
+    }
+
+    iframe {
+      width: 100%;
+      border: none;
+      background: black;
+    }
+
+    .main-frame {
+      height: 75vh;
+    }
+
+    .mail-frame {
+      height: 55vh;
+    }
+
+    @media (max-width: 700px) {
+      .main-frame {
+        height: 65vh;
+      }
+
+      .mail-frame {
+        height: 50vh;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="title">Login</div>
+
+      <iframe
+        class="main-frame"
+        src="https://www.raccoongame.com/login?redirect_uri=https%3A%2F%2Fwww.raccoongame.com%2Fwap%2Fdist%2F%23%2Fplatform%2Fset&lang=en"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="card">
+      <div class="title">Email</div>
+
+      <iframe
+        class="mail-frame"
+        src="https://www.tempemail.cc/">
+      </iframe>
+    </div>
+
+  </div>
+
+</body>
+</html>
